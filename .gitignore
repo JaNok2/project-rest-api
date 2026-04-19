@@ -1,0 +1,44 @@
+# ===== Build output =====
+target/
+build/
+out/
+*.class
+
+# ===== Maven / Gradle =====
+.mvn/
+mvnw
+mvnw.cmd
+.gradle/
+gradlew
+gradlew.bat
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ===== Eclipse =====
+.project
+.classpath
+.settings/
+.factorypath
+
+# ===== VS Code =====
+.vscode/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Secrets / runtime data =====
+.env
+application-local.properties
+application-prod.properties
+
+# ===== Uploaded files (runtime data) =====
+uploads/
+
+# ===== Logs =====
+*.log
+logs/
